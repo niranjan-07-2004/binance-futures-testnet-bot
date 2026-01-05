@@ -18,9 +18,7 @@ def main():
     api_key = os.getenv("API_KEY")
     api_secret = os.getenv("API_SECRET")
 
-    # ===== DEBUG CHECK (TEMPORARY) =====
-    print("DEBUG API_KEY:", api_key)
-    print("DEBUG API_SECRET:", api_secret)
+   
     # ==================================
 
     # Safety check
