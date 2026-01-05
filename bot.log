@@ -1,0 +1,17 @@
+2026-01-05 17:33:33,418 - INFO - Binance Futures Testnet client initialized
+2026-01-05 17:33:54,412 - ERROR - Market order error: APIError(code=-2014): API-key format invalid.
+2026-01-05 17:35:06,953 - INFO - Binance Futures Testnet client initialized
+2026-01-05 17:35:50,856 - ERROR - Market order error: APIError(code=-2014): API-key format invalid.
+2026-01-05 17:40:25,510 - INFO - Binance Futures Testnet client initialized
+2026-01-05 17:48:27,013 - INFO - Binance Futures Testnet client initialized
+2026-01-05 17:50:49,486 - INFO - Binance Futures Testnet client initialized
+2026-01-05 17:51:26,053 - ERROR - Market order error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-05 17:51:26,054 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-05 17:53:59,145 - INFO - Binance Futures Testnet client initialized
+2026-01-05 17:54:34,347 - ERROR - Market order error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-05 17:54:34,348 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-01-05 18:18:27,522 - INFO - Binance Futures Testnet client initialized
+2026-01-05 18:19:07,307 - ERROR - Market order error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-01-05 18:19:07,307 - ERROR - Order failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-01-05 18:23:12,039 - INFO - Binance Futures Testnet client initialized
+2026-01-05 18:23:54,848 - INFO - Market order placed: {'orderId': 11407512884, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf378c6ad0a207bcb5d25ac', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1767617633628}
